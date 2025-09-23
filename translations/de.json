@@ -1,0 +1,37 @@
+{
+  "services": {
+	"start": {
+	  "name": "Thermalprotokoll starten",
+	  "description": "Startet die Aufzeichnung thermischer Daten für die konfigurierten Räume.",
+	  "fields": {
+		"mode": {
+		  "name": "Modus",
+		  "description": "Wähle \"auskuehlen\" oder \"aufwaermen\"."
+		},
+		"interval": {
+		  "name": "Intervall",
+		  "description": "Intervall in Minuten zwischen den Messungen."
+		},
+		"filename": {
+		  "name": "Datei-Tag",
+		  "description": "Optionaler Zusatz, der an den generierten Dateinamen angehängt wird."
+		}
+	  }
+	},
+	"stop": {
+	  "name": "Thermalprotokoll stoppen",
+	  "description": "Beendet das laufende Thermalprotokoll und schließt die CSV-Datei."
+	},
+	"status": {
+	  "name": "Thermalprotokoll-Status abrufen",
+	  "description": "Gibt Informationen über den aktuellen Status des Thermalprotokolls zurück."
+	}
+  },
+  "entity": {
+	"sensor": {
+	  "thermal_protocol_status": {
+		"name": "Thermalprotokoll Status"
+	  }
+	}
+  }
+}

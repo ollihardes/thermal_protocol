@@ -1,0 +1,10 @@
+{
+  "domain": "thermal_protocol",
+  "name": "Thermal Protocol Logger",
+  "documentation": "https://github.com/example/thermal_protocol",
+  "requirements": [],
+  "version": "1.0.0",
+  "dependencies": [],
+  "codeowners": ["@openai-assistant"],
+  "iot_class": "local_polling"
+}

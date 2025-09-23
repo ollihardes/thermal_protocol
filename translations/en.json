@@ -1,0 +1,37 @@
+{
+  "services": {
+	"start": {
+	  "name": "Start thermal protocol",
+	  "description": "Start logging thermal data for configured rooms.",
+	  "fields": {
+		"mode": {
+		  "name": "Mode",
+		  "description": "Choose either \"auskuehlen\" (cooling) or \"aufwaermen\" (warming)."
+		},
+		"interval": {
+		  "name": "Interval",
+		  "description": "Interval in minutes between log entries."
+		},
+		"filename": {
+		  "name": "Filename tag",
+		  "description": "Optional tag appended to the generated file name."
+		}
+	  }
+	},
+	"stop": {
+	  "name": "Stop thermal protocol",
+	  "description": "Stop the active thermal protocol and close the CSV."
+	},
+	"status": {
+	  "name": "Get thermal protocol status",
+	  "description": "Return status information about the current thermal protocol."
+	}
+  },
+  "entity": {
+	"sensor": {
+	  "thermal_protocol_status": {
+		"name": "Thermal Protocol Status"
+	  }
+	}
+  }
+}

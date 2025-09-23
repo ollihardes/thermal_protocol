@@ -1,0 +1,40 @@
+start:
+  name: Start Thermal Protocol
+  description: >-
+	Start logging a thermal protocol. This will create a CSV file in the
+	configured storage directory and begin recording values at the given interval.
+  fields:
+	mode:
+	  required: true
+	  selector:
+		select:
+		  options:
+			- auskuehlen
+			- aufwaermen
+	  description: The operating mode – either "auskuehlen" or "aufwaermen".
+	interval:
+	  required: false
+	  selector:
+		number:
+		  min: 1
+		  mode: box
+		  unit_of_measurement: minutes
+	  description: Interval in minutes between log entries (default 10).
+	filename:
+	  required: false
+	  selector:
+		text:
+	  description: Optional filename tag appended to the generated CSV name.
+
+stop:
+  name: Stop Thermal Protocol
+  description: >-
+	Stop an active thermal protocol logging session and close the current CSV
+	file.
+
+status:
+  name: Thermal Protocol Status
+  description: >-
+	Retrieve the current status of the thermal protocol. This returns a
+	dictionary with the keys ``state``, ``mode``, ``interval``, ``filename`` and
+	``start_time``.
