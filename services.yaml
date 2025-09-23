@@ -8,25 +8,25 @@ start:
       name: Mode 
       required: true
       selector:
-      select:
-        options:
-        - auskuehlen
-        - aufwaermen
+        select:
+          options:
+            - auskuehlen
+            - aufwaermen
       description: The operating mode – either "auskuehlen" or "aufwaermen".
     interval:
       name: Interval
       required: false
       selector:
-      number:
-        min: 1
-        mode: box
-        unit_of_measurement: minutes
+        number:
+          min: 1
+          mode: box
+          unit_of_measurement: minutes
       description: Interval in minutes between log entries (default 10).
     filename:
       name: Filename tag 
       required: false
       selector:
-      text:
+        text:
       description: Optional filename tag appended to the generated CSV name.
 
 stop:
